@@ -1,0 +1,17 @@
+Online-Voting-System/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+│
+├── testbench/
+│   └── test-cases.md
+│
+├── simulation/
+│   └── simulation.md
+│
+└── docs/
+    ├── project-report.md
+    ├── system-design.md
+    └── user-manual.md
